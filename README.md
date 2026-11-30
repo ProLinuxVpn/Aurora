@@ -8,6 +8,29 @@ Glassmorphism · usage dashboard · EN/FA RTL · white-label · Tailwind v4 + Da
 
 ---
 
+## ⚠️ Shared / reseller panel — read this first
+
+**Do NOT use `install.sh` on a shared Rebecca panel.** It installs to the global template path `/var/lib/rebecca/templates/subscription/index.html` and restarts the Rebecca service — that changes the subscription page for **every** reseller on that server.
+
+For **one reseller only** on a shared panel, use `install-prolinux-reseller.sh` instead:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/ProLinuxVpn/Aurora/main/install-prolinux-reseller.sh | sudo bash
+```
+
+It only copies the template to its own directory, `/var/lib/rebecca/templates/prolinux/subscription/index.html`, touches nothing else, and restarts nothing. The panel owner then sets, **only for the ProLinux admin** (Settings → Subscriptions → that admin's subscription settings):
+
+```
+subscription_page_template = subscription/index.html
+custom_templates_directory = /var/lib/rebecca/templates/prolinux
+subscription_profile_title = ProLinux
+subscription_support_url   = https://t.me/ProLinuxsupport
+```
+
+No restart is needed — Rebecca reads the template from disk on every subscription-page request. The per-admin profile title + support URL are the verified safe part: they change only that reseller's page. (The per-admin template override is how Rebecca is designed, but verify it on your panel version before relying on it; if it is not honoured, the title/support branding still works and nothing else changes.)
+
+---
+
 ## 📸 Preview
 
 | Aurora Dark (`auroradark`) | Aurora Light (`auroralight`) |
