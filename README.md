@@ -2,7 +2,7 @@
 
 **A premium, single-file subscription page template for the [Rebecca panel](https://github.com/rebeccapanel/Rebecca) (`dev` branch), personalized for ProLinux.**
 
-Based on [Aurora by Ho3einK84](https://github.com/Ho3einK84/Aurora) (MIT). Brand: **ProLinux** · Support: https://t.me/ProLinuxShop · Sales bot: @ProLinuxVpnbot · Channel: https://t.me/ProLinuxShop · Default language: فارسی · Default theme: `auroradark`.
+Based on [Aurora by Ho3einK84](https://github.com/Ho3einK84/Aurora) (MIT). Brand: **ProLinux** · Support: https://t.me/ProLinuxsupport · Sales bot: @ProLinuxVpnbot · Channel: https://t.me/ProLinuxShop · Default language: فارسی · Default theme: `auroradark`.
 
 Glassmorphism · usage dashboard · EN/FA RTL · white-label · Tailwind v4 + DaisyUI v5 + vanilla JS
 

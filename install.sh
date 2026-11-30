@@ -79,7 +79,7 @@ require_root_if_needed() {
 
 # Read current branding fields from an installed ProLinux index.html (if present)
 CUR_BRAND="ProLinux"
-CUR_SUPPORT="https://t.me/ProLinuxShop"
+CUR_SUPPORT="https://t.me/ProLinuxsupport"
 CUR_LANG="fa"
 CUR_THEME="auroradark"
 CUR_LOGO=""
@@ -92,7 +92,7 @@ detect_current_config() {
   local target_file=${1:-$DEFAULT_TARGET_FILE}
   IS_INSTALLED=0
   CUR_BRAND="ProLinux"
-  CUR_SUPPORT="https://t.me/ProLinuxShop"
+  CUR_SUPPORT="https://t.me/ProLinuxsupport"
   CUR_LANG="fa"
   CUR_THEME="auroradark"
   CUR_LOGO=""
