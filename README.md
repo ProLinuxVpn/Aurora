@@ -1,6 +1,8 @@
-# 🌌 Aurora
+# 🌌 ProLinux — Aurora Template
 
-**A premium, single-file subscription page template for the [Rebecca panel](https://github.com/rebeccapanel/Rebecca) (`dev` branch).**
+**A premium, single-file subscription page template for the [Rebecca panel](https://github.com/rebeccapanel/Rebecca) (`dev` branch), personalized for ProLinux.**
+
+Based on [Aurora by Ho3einK84](https://github.com/Ho3einK84/Aurora) (MIT). Brand: **ProLinux** · Support: https://t.me/ProLinuxShop · Sales bot: @ProLinuxVpnbot · Channel: https://t.me/ProLinuxShop · Default language: فارسی · Default theme: `auroradark`.
 
 Glassmorphism · usage dashboard · EN/FA RTL · white-label · Tailwind v4 + DaisyUI v5 + vanilla JS
 
@@ -40,7 +42,7 @@ Glassmorphism · usage dashboard · EN/FA RTL · white-label · Tailwind v4 + Da
 Run the one-line installer on your Rebecca server to install, customize brand information, and reload the service automatically:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Ho3einK84/Aurora/main/install.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/ProLinuxVpn/Aurora/main/install.sh | sudo bash
 ```
 
 ### Option 2: Manual Download
@@ -50,7 +52,7 @@ In **Master Settings → Subscriptions**, drop the latest build at
 
 ```bash
 wget -O /var/lib/rebecca/templates/subscription/index.html \
-  https://github.com/Ho3einK84/Aurora/releases/latest/download/index.html
+  https://github.com/ProLinuxVpn/Aurora/releases/latest/download/index.html
 ```
 
 ---

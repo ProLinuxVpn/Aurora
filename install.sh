@@ -1,15 +1,16 @@
 #!/usr/bin/env bash
 # ==============================================================================
-# 🌌 Aurora Template Installer & Manager for Rebecca Panel
-# https://github.com/Ho3einK84/Aurora
+# 🌌 ProLinux Template Installer & Manager for Rebecca Panel
+# Based on Aurora by Ho3einK84 — https://github.com/Ho3einK84/Aurora
+# https://github.com/ProLinuxVpn/Aurora
 # ==============================================================================
 set -euo pipefail
 
 readonly SCRIPT_VERSION="2.1.1"
 readonly DEFAULT_TARGET_DIR="/var/lib/rebecca/templates/subscription"
 readonly DEFAULT_TARGET_FILE="${DEFAULT_TARGET_DIR}/index.html"
-readonly RELEASE_URL="https://github.com/Ho3einK84/Aurora/releases/latest/download/index.html"
-readonly RAW_SCRIPT_URL="https://raw.githubusercontent.com/Ho3einK84/Aurora/main/install.sh"
+readonly RELEASE_URL="https://github.com/ProLinuxVpn/Aurora/releases/latest/download/index.html"
+readonly RAW_SCRIPT_URL="https://raw.githubusercontent.com/ProLinuxVpn/Aurora/main/install.sh"
 
 # If invoked via `curl ... | sudo bash` (no args), re-exec from a temp file so interactive /dev/tty reads work cleanly
 if [[ ! -t 0 ]] && [[ -z "${BASH_SOURCE[0]:-}" || "${BASH_SOURCE[0]:-}" == "main" || "${BASH_SOURCE[0]:-}" == "stdin" ]] && [[ -z "${AURORA_INSTALL_REEXEC:-}" ]]; then
@@ -76,13 +77,13 @@ require_root_if_needed() {
   fi
 }
 
-# Read current branding fields from an installed Aurora index.html (if present)
-CUR_BRAND="Aurora"
-CUR_SUPPORT=""
-CUR_LANG="en"
+# Read current branding fields from an installed ProLinux index.html (if present)
+CUR_BRAND="ProLinux"
+CUR_SUPPORT="https://t.me/ProLinuxShop"
+CUR_LANG="fa"
 CUR_THEME="auroradark"
 CUR_LOGO=""
-CUR_ANNOUNCE=""
+CUR_ANNOUNCE="خرید و تمدید: @ProLinuxVpnbot — کانال: t.me/ProLinuxShop"
 CUR_SERVER_BREAKDOWN="1"
 CUR_BRAND_RAW=""
 IS_INSTALLED=0
@@ -90,12 +91,12 @@ IS_INSTALLED=0
 detect_current_config() {
   local target_file=${1:-$DEFAULT_TARGET_FILE}
   IS_INSTALLED=0
-  CUR_BRAND="Aurora"
-  CUR_SUPPORT=""
-  CUR_LANG="en"
+  CUR_BRAND="ProLinux"
+  CUR_SUPPORT="https://t.me/ProLinuxShop"
+  CUR_LANG="fa"
   CUR_THEME="auroradark"
   CUR_LOGO=""
-  CUR_ANNOUNCE=""
+  CUR_ANNOUNCE="خرید و تمدید: @ProLinuxVpnbot — کانال: t.me/ProLinuxShop"
   CUR_SERVER_BREAKDOWN="1"
   CUR_BRAND_RAW=""
 
